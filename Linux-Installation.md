@@ -2,9 +2,8 @@ WORK IN PROGRESS
 
 ![Screenshot 2022-05-13 at 17 15 34](https://user-images.githubusercontent.com/869796/168337168-c1d52de6-109e-4e47-b52f-efcc508ec832.png)
 
-Sample unlock output:
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Sample unlock output (click to expand)</summary>
 
 ```
 Unlocker 4.2.0 for VMware Workstation/Player
@@ -213,9 +212,8 @@ Press Enter key to continue...
 </details>
 
 
-Sample relock output:
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Sample relock output (click to expand)</summary>
 
 ```
 Relocker 4.2.0 for VMware Workstation/Player
@@ -241,9 +239,8 @@ Press Enter key to continue...
 
 </details>
 
-Sample check output:
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Sample check output (click to expand)</summary>
 
 ```
 Checker 4.2.0 for VMware Workstation/Player
