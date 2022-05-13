@@ -8,6 +8,10 @@ WORK IN PROGRESS
 ![Screenshot 2022-05-13 at 15 04 58](https://user-images.githubusercontent.com/869796/168336973-00eb04bc-3567-477e-b193-30ea604baa37.png)
 
 Sample unlock.exe output:
+
+<details>
+  <summary>Click to expand!</summary>
+
 ```
 Unlocker 4.2.0 for VMware Workstation/Player
 ============================================
@@ -204,7 +208,12 @@ Starting task  C:\Program Files (x86)\VMware\VMware Workstation\vmware-tray.exe
 Press Enter key to continue...
 ```
 
+</details>
+
 Sample relock.exe output:
+<details>
+  <summary>Click to expand!</summary>
+
 ```
 Relocker 4.2.0 for VMware Workstation/Player
 ============================================
@@ -237,7 +246,12 @@ Starting task  C:\Program Files (x86)\VMware\VMware Workstation\vmware-tray.exe
 Press Enter key to continue...
 ```
 
+</details>
+
 Sample check.exe output:
+<details>
+  <summary>Click to expand!</summary>
+
 ```
 Checker 4.2.0 for VMware Workstation/Player
 ============================================
@@ -261,3 +275,5 @@ SHA256: 13b1b553abb4ac5698a74d468d0848bcb78c13e854eea9eb2ce650d609472272
 
 Press Enter key to continue...
 ```
+
+</details>
