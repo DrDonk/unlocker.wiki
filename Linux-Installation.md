@@ -3,6 +3,9 @@ WORK IN PROGRESS
 ![Screenshot 2022-05-13 at 17 15 34](https://user-images.githubusercontent.com/869796/168337168-c1d52de6-109e-4e47-b52f-efcc508ec832.png)
 
 Sample unlock output:
+<details>
+  <summary>Click to expand!</summary>
+
 ```
 Unlocker 4.2.0 for VMware Workstation/Player
 ============================================
@@ -207,7 +210,13 @@ Copying VMware Tools...
 Press Enter key to continue...
 ```
 
+</details>
+
+
 Sample relock output:
+<details>
+  <summary>Click to expand!</summary>
+
 ```
 Relocker 4.2.0 for VMware Workstation/Player
 ============================================
@@ -230,7 +239,12 @@ Removing VMware Tools...
 Press Enter key to continue...
 ```
 
+</details>
+
 Sample check output:
+<details>
+  <summary>Click to expand!</summary>
+
 ```
 Checker 4.2.0 for VMware Workstation/Player
 ============================================
@@ -254,3 +268,5 @@ SHA256: 50bf657f5c75033691037b37415893199f9964bbbdeda4ad05fc559b92d75f43
 
 Press Enter key to continue...
 ```
+
+</details>
