@@ -231,8 +231,8 @@ Restoring files...
 /home/developer/Projects/unlocker420/backup/16.2.3/vmware-vmx-stats -> /usr/lib/vmware/bin/vmware-vmx-stats
 
 Removing VMware Tools...
-/usr/lib/vmware/isoimages/darwinPre15.iso/usr/lib/vmware/isoimages/darwin.iso
-
+/usr/lib/vmware/isoimages/darwinPre15.iso
+/usr/lib/vmware/isoimages/darwin.iso
 
 Press Enter key to continue...
 ```
