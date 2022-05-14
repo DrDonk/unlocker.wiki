@@ -232,7 +232,8 @@ C:\Users\developer\Projects\unlocker420\backup\16.2.3.19376536\vmware-vmx-debug.
 C:\Users\developer\Projects\unlocker420\backup\16.2.3.19376536\vmware-vmx-stats.exe -> C:\Program Files (x86)\VMware\VMware Workstation\x64\vmware-vmx-stats.exe
 
 Removing VMware Tools...
-C:\Program Files (x86)\VMware\VMware Workstation\darwinPre15.isoC:\Program Files (x86)\VMware\VMware Workstation\darwin.iso
+C:\Program Files (x86)\VMware\VMware Workstation\darwinPre15.iso
+C:\Program Files (x86)\VMware\VMware Workstation\darwin.iso
 
 Starting VMware services and tasks...
 Starting service  VMAuthdService
