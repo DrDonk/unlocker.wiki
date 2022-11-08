@@ -30,3 +30,17 @@ VM > Power > Power On to Firmware.
 ![Screenshot 2022-11-08 at 12 54 48](https://user-images.githubusercontent.com/869796/200572757-60b30293-8180-4a74-b015-df474f0735ef.jpg)
 
 ONce the test has been completed shut the guest down and zip up the serial.log and vmware.log files in the guest folder. They can then be attached to any issues or dicussions.
+
+Please note that these errors are normal(?!) even when running macOS in Fusion on real Apple hardware.
+
+```
+ACPI Error: ACPI Error: [PSTA][PSTA] Namespace lookup failure, AE_NOT_FOUND Namespace lookup failure, AE_NOT_FOUND (20160930/psargs-463)
+ (20160930/psargs-463)
+[_STA] @00001 #002D:  [_STA] @00001 #002D:  
+No Local Variables are initialized for method [_STA]
+No Local Variables are initialized for method [_STA]
+No Arguments are initialized for method [_STA]
+No Arguments are initialized for method [_STA]
+ACPI Error: ACPI Error: Method parse/execution failed Method parse/execution failed [\_SB.PCI0.P2P0.S1F0._STA] (Node ffffffa2292e7630)[\_SB.PCI0.P2P0.S1F0._STA] (Node ffffffa2292e7630), AE_NOT_FOUND, AE_NOT_FOUND (20160930/psparse-632)
+ (20160930/psparse-632)
+```
