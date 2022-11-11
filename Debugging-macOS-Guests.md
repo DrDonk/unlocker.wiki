@@ -8,6 +8,8 @@ answer.msg.serial.file.open = "Replace"
 serial0.fileName = "serial.log"
 serial0.fileType = "file"
 serial0.present = "TRUE"
+serial0.tryNoRxLoss = "TRUE"
+serial0.yieldOnMsrRead = "TRUE"
 vmx.buildType = "debug"
 ```
 4. Power on to the firmware using the menus:
