@@ -1,4 +1,4 @@
-Welcome to the unlocker wiki!
+Welcome to the Unlocker wiki!
 
 Knowledge Base
 
