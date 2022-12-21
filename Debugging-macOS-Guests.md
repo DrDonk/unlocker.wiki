@@ -33,7 +33,7 @@ VM > Power > Power On to Firmware.
 
 ![Screenshot 2022-11-08 at 12 54 48](https://user-images.githubusercontent.com/869796/200572757-60b30293-8180-4a74-b015-df474f0735ef.jpg)
 
-ONce the test has been completed shut the guest down and zip up the serial.log and vmware.log files in the guest folder. They can then be attached to any issues or dicussions.
+After the test has been completed shut the guest down and zip up the serial.log and vmware.log files in the guest folder. They can then be attached to any issues or dicussions.
 
 Please note that these errors are normal(?!) even when running macOS in Fusion on real Apple hardware.
 
