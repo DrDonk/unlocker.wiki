@@ -12,4 +12,10 @@ to
 
 https://github.com/DrDonk/unlocker/issues/47
 
+| CPU                | macOS         | Notes                          |
+|--------------------|---------------|--------------------------------|
+| Intel pre-Haswell  | macOS 10.6-12 | ESXi use 7.0 U2 hardware       |
+| Intel post-Haswell | macOS 10.6-13 | ESXi use 7.0 U2 hardware       |
+| AMD Ryzen          | macOS 11-12   | These are the only ones tested |
+
 Please do not upgrade to Ventura at this time if you have AMD or Intel pre-Haswell CPUs.
