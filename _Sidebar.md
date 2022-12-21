@@ -1,2 +1,2 @@
 Knowledge Base
-[link to repository] (https://github.com/DrDonk/unlocker/wiki/Create-a-bootable-macOS-Recovery-vIrtual-disk)
+macOS Recovery  = [link to repository] (https://github.com/DrDonk/unlocker/wiki/Create-a-bootable-macOS-Recovery-vIrtual-disk)
