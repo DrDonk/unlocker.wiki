@@ -1,5 +1,6 @@
 Knowledge Base
 
+* [VMware macOS Guest Policy](https://github.com/DrDonk/unlocker/wiki/VMware-macOS-Guest-Policy)
 * [Building from source](https://github.com/DrDonk/unlocker/wiki/Building-from-source)
 * [False positive from antivirus software](https://github.com/DrDonk/unlocker/wiki/False-positive-from-antivirus-software)
 * [AMD CPUs](https://github.com/DrDonk/unlocker/wiki/AMD-CPUs)
