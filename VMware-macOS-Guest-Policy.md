@@ -1,4 +1,4 @@
-VMware is changing it's policy on which host and guest macOS versions they support. You should check these VMware 
+VMware is changing its policy on which host and guest macOS versions they support. You should check these VMware 
 KB articles for latest informtion
 
 VMware Fusion: https://kb.vmware.com/s/article/88697
