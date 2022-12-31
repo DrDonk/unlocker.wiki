@@ -4,6 +4,7 @@ WIP
 Sample output from unlock on Windows.
 
 <details>
+<summary>Click me</summary>
 
 ```
 Unlocker 4.2.4 for VMware Workstation/Player
