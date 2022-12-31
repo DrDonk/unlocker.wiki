@@ -20,5 +20,6 @@ Utilities
 * [unlock](https://github.com/DrDonk/unlocker/wiki/unlock) 
 * [relock](https://github.com/DrDonk/unlocker/wiki/relock) 
 * [check](https://github.com/DrDonk/unlocker/wiki/check) 
-* [hostcaps](https://github.com/DrDonk/unlocker/wiki/hostcaps) 
+* [hostcaps](https://github.com/DrDonk/unlocker/wiki/hostcaps)
+* dumpsmc
 * cpuid
