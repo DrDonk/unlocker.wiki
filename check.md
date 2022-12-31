@@ -3,6 +3,7 @@ WIP
 Sample output of check on Windows.
 
 <details>
+<summary>Click me</summary>
 
 ```
 
