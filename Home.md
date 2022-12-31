@@ -1,5 +1,14 @@
 Welcome to the Unlocker wiki!
 
+Progams
+
+* [unlock](https://github.com/DrDonk/unlocker/wiki/unlock) 
+* [relock](https://github.com/DrDonk/unlocker/wiki/relock) 
+* [check](https://github.com/DrDonk/unlocker/wiki/check) 
+* [hostcaps](https://github.com/DrDonk/unlocker/wiki/hostcaps)
+* dumpsmc
+* cpuid
+
 Knowledge Base
 
 * [VMware macOS Guest Policy](https://github.com/DrDonk/unlocker/wiki/VMware-macOS-Guest-Policy)
@@ -14,12 +23,3 @@ Templates
 * Common
 * Intel
 * AMD
-
-Utilities
-
-* [unlock](https://github.com/DrDonk/unlocker/wiki/unlock) 
-* [relock](https://github.com/DrDonk/unlocker/wiki/relock) 
-* [check](https://github.com/DrDonk/unlocker/wiki/check) 
-* [hostcaps](https://github.com/DrDonk/unlocker/wiki/hostcaps)
-* dumpsmc
-* cpuid
