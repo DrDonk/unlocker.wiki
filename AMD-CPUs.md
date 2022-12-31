@@ -5,7 +5,7 @@ success or failures in that issue.
 
 https://github.com/DrDonk/unlocker/issues/33
 
-At this time Ventura does not work please read [Ventura KB](https://github.com/DrDonk/unlocker/wiki/macOS-Ventura-Guests).
+**At this time Ventura does not work please read [Ventura KB](https://github.com/DrDonk/unlocker/wiki/macOS-Ventura-Guests).**
 
 You must have Hyper-V disabled on Windows or VMware falls back to a mode called ULM. CPUID masking is not available in ULM mode as it is pushed to Windows for the low level VMX/SVM operations. You can see if VMware is in ULM mode on Hyper-V by searching the guest's vmware.log file for these 2 lines:
 
