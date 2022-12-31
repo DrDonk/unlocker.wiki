@@ -7,3 +7,12 @@ Knowledge Base
 * [macOS Ventura Guests](https://github.com/DrDonk/unlocker/wiki/macOS-Ventura-Guests)
 * [macOS Guest Debugging](https://github.com/DrDonk/unlocker/wiki/Debugging-macOS-Guests)
 * [macOS Recovery](https://github.com/DrDonk/unlocker/wiki/Create-a-bootable-macOS-Recovery-vIrtual-disk)
+
+Utilities
+
+* [unlock](https://github.com/DrDonk/unlocker/wiki/unlock) 
+* [relock](https://github.com/DrDonk/unlocker/wiki/relock) 
+* [check](https://github.com/DrDonk/unlocker/wiki/check) 
+* [hostcaps](https://github.com/DrDonk/unlocker/wiki/hostcaps) 
+* dumpsmc
+* cpuid
