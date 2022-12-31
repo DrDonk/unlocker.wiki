@@ -1,4 +1,5 @@
-Knowledge Base
+<details>
+<summary>Knowledge Base</summary>
 
 * [VMware macOS Guest Policy](https://github.com/DrDonk/unlocker/wiki/VMware-macOS-Guest-Policy)
 * [Building from source](https://github.com/DrDonk/unlocker/wiki/Building-from-source)
@@ -7,8 +8,10 @@ Knowledge Base
 * [macOS Ventura Guests](https://github.com/DrDonk/unlocker/wiki/macOS-Ventura-Guests)
 * [macOS Guest Debugging](https://github.com/DrDonk/unlocker/wiki/Debugging-macOS-Guests)
 * [macOS Recovery](https://github.com/DrDonk/unlocker/wiki/Create-a-bootable-macOS-Recovery-vIrtual-disk)
+</details>
 
-Utilities
+<details>
+<summary>Utilities </summary>
 
 * [unlock](https://github.com/DrDonk/unlocker/wiki/unlock) 
 * [relock](https://github.com/DrDonk/unlocker/wiki/relock) 
@@ -16,3 +19,4 @@ Utilities
 * [hostcaps](https://github.com/DrDonk/unlocker/wiki/hostcaps) 
 * dumpsmc
 * cpuid
+</details>
