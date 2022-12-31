@@ -1,1 +1,1 @@
-(c) David Parsons
+© David Parsons
