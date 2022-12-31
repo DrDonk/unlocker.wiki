@@ -1,6 +1,6 @@
 WIP
 
-Sample output of checker on Windows.
+Sample output of check on Windows.
 
 <details>
 
