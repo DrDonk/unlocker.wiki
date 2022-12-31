@@ -3,6 +3,7 @@ WIP
 Sample output of relock on Windows.
 
 <details>
+<summary>Click me</summary>
 
 ```
 Relocker 4.2.4 for VMware Workstation/Player
