@@ -3,6 +3,7 @@ WIP
 Sample output of hostcaps on Windows.
 
 <details>
+<summary>Click me</summary>
 
 ```
 
