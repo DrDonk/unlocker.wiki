@@ -13,7 +13,7 @@ To build from source, do the following:
 4. `git clone https://github.com/DrDonk/unlocker.git`
 5. `cd unlocker`
 6. `build.cmd x.y.z` where x.y.z is the desiered Unlocker version number; e.g. 4.2.1.
-7. `cd dist/windows`
+7. `cd build/windows`
 8. Run the binaries as needed.
 
 ### Building on Linux
@@ -24,7 +24,7 @@ To build from source, do the following:
 4. `git clone https://github.com/DrDonk/unlocker.git`
 5. `cd unlocker`
 6. `sh build.sh x.y.z` where x.y.z is the desired Unlocker version number; e.g. 4.2.1.
-7. `cd dist/linux`
+7. `cd build/linux`
 8. Run the binaries as needed. 
 
 ### Build a specific release
