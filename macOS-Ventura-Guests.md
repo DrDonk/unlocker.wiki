@@ -10,7 +10,7 @@ to
 
 `ethernet0.virtualDev = "vmxnet3"`
 
-https://github.com/DrDonk/unlocker/issues/47
+
 
 | CPU                | macOS         | Notes                          |
 |--------------------|---------------|--------------------------------|
