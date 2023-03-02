@@ -1,11 +1,8 @@
+### **At this time Ventura does not work please read [Ventura KB](https://github.com/DrDonk/unlocker/wiki/macOS-Ventura-Guests).**
+
 A patched macOS AMD kernel must be used to run on older AMD systems, but there is a workaround if you have a modern
 AMD Ryzen CPU. The unlocker cannot patch this but we can recommend settings for the VMX file that allows macOS to
-run on recent AMD CPUs. The tests are being recorded in this issue, and it would be useful if more can report
-success or failures in that issue.
-
-https://github.com/DrDonk/unlocker/issues/33
-
-**At this time Ventura does not work please read [Ventura KB](https://github.com/DrDonk/unlocker/wiki/macOS-Ventura-Guests).**
+run on recent AMD CPUs. 
 
 You must have Hyper-V disabled on Windows or VMware falls back to a mode called ULM. CPUID masking is not available in ULM mode as it is pushed to Windows for the low level VMX/SVM operations. You can see if VMware is in ULM mode on Hyper-V by searching the guest's vmware.log file for these 2 lines:
 
