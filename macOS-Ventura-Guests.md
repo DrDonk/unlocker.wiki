@@ -1,7 +1,7 @@
 There are a known issues that Ventura guests boot loop in VMware Workstation. The situation after extensive testing is:
 
 1. Intel pre-Haswell CPUs dropped by Apple in Ventura - no way to patch need to look at OCLP
-2. AMD CPUs no longer work in Ventura possibly due to how CPUID leaf 4 is read - no way to patch need to look at OpenCore and other solutions
+2. AMD CPUs no longer work in Ventura possibly due to how CPUID leaf 7 is read - no way to patch need to look at OpenCore and other solutions
 3. Intel Haswell+ CPUS, which are supported, make sure you set 
 
 `ethernet0.virtualDev = "e1000e"`
